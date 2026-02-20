@@ -1,0 +1,108 @@
+.hero-header{
+    background: #a0f1bd;
+}
+.hero-header h4 a{
+    font-size: 16px;
+    text-decoration: none;
+}
+.hero-header h4{
+    color: #2e4f21;
+}
+.hero-header h5 a{
+    font-size: 15px;
+    text-decoration: none;
+    color: #2e4f21 !important;
+    font-weight: medium;
+}
+
+
+.nav-bar{
+    place-content: end;
+}
+.nav-bar button{
+    padding: 10px 30px;
+    background: #2e4f21;
+}
+
+.nav-bar button:hover{
+    background-color: white;
+    color: black !important;
+}
+
+
+.hero h2{
+    color: #2e4f21;
+    font-family: "Work Sans", sans-serif;
+}
+
+.hero p{
+    color: #2e4f21;
+}
+
+.hero button{
+    padding: 10px 30px;
+    background: #2e4f21;
+}
+
+.hero button:hover{
+    background-color: white;
+    color: black !important;
+}
+
+.services button{
+    padding: 10px 30px;
+    background: #2e4f21;
+}
+
+.services button:hover{
+    background-color: #8ed970;
+    color: black !important;
+    transition: all 0.5s ease-in-out;
+}
+
+.services h2,p{
+    color: #2e4f21;
+    font-family: "Work Sans", sans-serif;
+}
+
+.div{
+    background: rgb(247, 246, 246);
+    border-radius: 10px;
+}
+.div:hover{
+    background-color: #8ed970;
+}
+
+.card{
+    background: #d2f8dc !important;
+}
+.card2{
+    background: #d2f8dc !important;
+    place-self: end;
+}
+
+.Clients h1{
+    color: #2e4f21;
+    font-family: "Work Sans", sans-serif;
+}
+
+.car2{
+    background: white !important;
+}
+
+.manage{
+    border-left: 1px solid black;
+}
+
+.manage-text img{
+    border-radius: 50px;
+}
+
+.for{
+    border-left: 1px solid black;
+}
+
+i{
+    font-size: 50px;
+    color: #2e4f21;
+}
